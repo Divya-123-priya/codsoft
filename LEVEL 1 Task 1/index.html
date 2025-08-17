@@ -1,0 +1,197 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" 
+    integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" 
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+    <link rel="stylesheet" href="style.css">
+    <title>Portfolio</title>
+</head>
+<body>
+
+    <!--NAVBAR-->
+    <nav>
+        <div class="left">
+          <a href="/">Divyapriya K</a>
+        </div>
+        <div class="right">
+            <a href="http://github.com" target="_blank" rel="noopener noreferrer">
+                <i class="fa-brands fa-github"></i>
+                <span>Github</span>
+            </a>
+            
+
+            <a href="http://linkedin.com" target="_blank" rel="noopener noreferrer">
+                <i class="fa-brands fa-linkedin"></i>
+                <span>Linkedin</span>
+            </a>
+           
+
+            <a href="mailto:divyapriya.kalaivendhan@gmail.com" >
+                <i class="fa-solid fa-envelope"></i>
+                <span>Email</span>
+            </a>     
+        </div>
+    </nav>
+
+     
+    <main>
+        <!-- SECTION 1: Hero -->
+         <section class="hero-section">
+            <div class="text">
+            <h2>Hi, I'm Divyapriya </h2>
+            <p>A passionate Computer Science student with skills in web development, AI, and problem-solving. I love building creative, efficient solutions that make technology accessible and impactful for everyone.</p>
+
+            <div class="links">
+                <a href="#skills">
+                    <i class="fa-solid fa-code"></i>
+                    <span>Skills</span>
+                </a>
+
+                <a href="#about">
+                    <i class="fa-solid fa-pen"></i>
+                    <span>About</span>
+                </a>
+
+                <a href="#projects">
+                    <i class="fa-solid fa-folder-open"></i>
+                    <span>Project</span>
+                </a>
+
+                <a href="#resume">
+                    <i class="fa-solid fa-file"></i>
+                    <span>Resume</span>
+                </a>
+
+                <a href="#contact">
+                    <i class="fa-solid fa-envelope"></i>
+                    <span>Contact</span>
+                </a>
+            </div>
+            </div>
+
+            <div class="hero-image"> 
+                <img src="images/T-10898.JPG" alt="Divyapriya">
+            </div>
+        </section>
+
+
+        <!-- SECTION 2: Skills -->
+         <section id="skills" class="skills-section">
+            <h2>Skills</h2>
+            <div class="text">
+                Skilled in HTML, CSS, JavaScript, Python, and C for creating interactive, responsive websites, applications, and efficient software solutions.
+            </div>
+
+            <div class="cells">
+                <div class="cell">
+                    <img src="images/html.logo.png" alt="html logo">
+                    <span>HTML</span> 
+                </div>
+
+                <div class="cell">
+                    <img src="images/css.logo.png" alt="css logo">
+                    <span>CSS</span> 
+                </div>
+
+                <div class="cell">
+                    <img src="images/javascript.logo.png" alt="javascript logo">
+                    <span>JAVASCRIPT</span> 
+                </div>
+
+                <div class="cell">
+                    <img src="images/python.logo.png" alt="python logo">
+                    <span>PYTHON</span> 
+                </div>
+
+                <div class="cell">
+                    <img src="images/c.logo.png" alt="c logo">
+                    <span>C</span> 
+                </div>
+            </div>
+         </section>
+
+
+        <!-- SECTION 3: About -->
+         <section id="about" class="about-section">
+            <h2>About</h2>
+
+            <div class="group">
+                <div class="person-details">
+                    <img src="images/about.png">
+                    <p>Divyapriya</p>
+                    <p>Eagerly waiting for IT career and work with a versatile Programmer</p>
+                </div>
+
+                <div class="text">
+                    "I’m a final-year CSE student passionate about coding, problem-solving, and building innovative applications. Skilled in full stack development, I enjoy creating impactful, user-friendly solutions using 
+                    modern programming languages and technologies."
+                </div>
+            </div>
+         </section>
+
+
+        <!-- SECTION 4: Projects -->
+         <section id="projects" class="projects-section">
+            <h2>Projects</h2>
+        <div class="project-card">
+            <h3>To-Do App</h3>
+            <p>
+            A simple yet efficient task management web application designed to help users organize their daily activities with ease. 
+            This project allows users to add, edit, delete, and mark tasks as completed, offering a seamless and intuitive experience. 
+            It demonstrates CRUD (Create, Read, Update, Delete) operations using HTML, CSS, and JavaScript, along with clean and responsive UI design principles. 
+            The application improves productivity by tracking pending and completed tasks efficiently, making it ideal for students, professionals, and anyone who wants better time management.
+            </p>
+        </div>
+        <div class="project-card">
+        <h3>Resume Builder & Checker with Chatbot</h3>
+        <p>
+            An intelligent and user-friendly application that assists users in creating professional resumes while checking for grammar, formatting, and structure improvements in real-time. 
+            This system features a guided resume-building process, automated validation, and an integrated chatbot powered by Natural Language Processing (NLP) to answer career-related queries. 
+            It is built using HTML, CSS, JavaScript, and backend technologies, ensuring smooth data handling and user interaction. 
+            The project demonstrates expertise in interactive UI design, real-time processing, and NLP-based chatbot development.
+        </p>
+        </div>
+        <div class="project-card">
+        <h3>Sentiment Analysis System for Product Reviews</h3>
+        <p>
+            A machine learning-based application that analyzes customer product reviews and classifies them as positive, negative, or neutral. 
+            The system uses Natural Language Processing (NLP) techniques for text preprocessing, feature extraction, and sentiment classification. 
+            It is developed using Python, Pandas, Scikit-learn, and TensorFlow, and includes a web interface for easy input and analysis. 
+            This project showcases data preprocessing, machine learning model training, and real-world deployment of AI solutions for business decision-making.
+        </p>
+        </div>
+         </section>
+
+
+        <!-- SECTION 5: Resume -->
+         <section id="resume" class="resume-section">
+            <h2>Resume</h2>
+            <a href="Resume.pdf" download class="btn">Download Resume</a>
+         </section>
+
+        <!-- SECTION 6: Contact -->
+         <section id="contact" class="contact-section">
+             <h2>Contact Me</h2>
+             <p>Email: divyapriya.kalaivendhan@gmail.com</p>
+             <p>Phone: 9344654960</p>
+         </section>
+
+        <!-- SECTION 7: Footer -->
+         <section>
+            <p>&copy; 2025 Divyapriya | All Rights Reserved</p>
+         </section>
+
+    </main>
+</body>
+</html>
